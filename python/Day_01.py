@@ -2,7 +2,7 @@ import pandas as pd
 import math
 
 # Read the input file into a DataFrame
-df = pd.read_table('../data/input.txt', header = None)
+df = pd.read_table('../data/input_01.txt', header = None)
 
 # Answer to Part 1
 list1 = (
